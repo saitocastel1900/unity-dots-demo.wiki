@@ -4,3 +4,6 @@ https://media.colorfulpalette.co.jp/n/n669486062bf7
 https://www.f-sp.com/entry/2019/04/18/175747  
 https://gametukurikata.com/dots/ecs  
 https://www.youtube.com/watch?v=vzF00Wb6wNY
+https://qiita.com/aobat/items/262293651fbbd696c171  
+https://tsubakit1.hateblo.jp/entry/2018/03/25/180203  
+https://zenn.dev/k41531/articles/5168cc291b4dfa  　　
